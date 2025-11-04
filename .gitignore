@@ -20,6 +20,5 @@ web-build/
 /.expo
 
 # Environment
-.env
-.env.local
 
+config.bat
